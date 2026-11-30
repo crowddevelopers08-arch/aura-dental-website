@@ -86,8 +86,9 @@ export default function HomeHero() {
         </h1>
 
         <p className="mx-auto mb-[30px] max-w-[800px] text-center text-[20px] leading-[1.4] text-black">
-          At Aura Dental, we combine gentle care with advanced technology to ensure every visit
-          leaves your smile healthy, bright, and full of confidence.
+          At Aura Dental, we combine gentle care with advanced technology to
+          ensure every visit leaves your smile healthy, bright, and full of
+          confidence.
         </p>
 
         {/* Google review badge */}
@@ -104,7 +105,9 @@ export default function HomeHero() {
               837 Google Reviews
             </span>
             <span className="hidden h-4 w-px bg-[#d2d2d2] sm:block" />
-            <span className="text-[18px] tracking-[-1px] text-[#fbbc04]">★★★★★</span>
+            <span className="text-[18px] tracking-[-1px] text-[#fbbc04]">
+              ★★★★★
+            </span>
             <span className="text-[18px] font-bold text-[#163527]">4.7/5</span>
           </div>
         </div>
@@ -114,9 +117,10 @@ export default function HomeHero() {
           <div className="relative aspect-[3/2] w-full overflow-hidden rounded-[20px]">
             <Image
               src="/images/close-up-boy-playing-kids-park.jpg"
-              alt="close-up-boy-playing-kids-park"
+              alt="Child smiling while playing outdoors"
               fill
-              priority
+              fetchPriority="high"
+              loading="eager"
               quality={60}
               sizes="calc(100vw - 40px)"
               className="object-cover"
@@ -197,7 +201,9 @@ export default function HomeHero() {
                     ))}
                   </ul>
                   <div className="mt-4 flex flex-wrap items-center gap-3">
-                    <span className="text-[15px] font-semibold text-white">{card.ctaText}</span>
+                    <span className="text-[15px] font-semibold text-white">
+                      {card.ctaText}
+                    </span>
                     <Link
                       href={card.ctaHref}
                       className="rounded-[20px] bg-[#d3b871] px-5 py-2 text-[16px] font-semibold text-[#1d4231] transition-colors hover:bg-[#c9a95d]"
