@@ -111,15 +111,17 @@ export default function HomeHero() {
 
         {/* Mobile: single lifestyle image + CTA (matches the source's mobile-only widgets) */}
         <div className="mt-5 md:mt-8 md:hidden">
-          <Image
-            src="/images/close-up-boy-playing-kids-park.jpg"
-            alt="close-up-boy-playing-kids-park"
-            width={1200}
-            height={800}
-            priority
-            sizes="calc(100vw - 40px)"
-            className="h-auto w-full rounded-[20px] object-cover"
-          />
+          <div className="relative aspect-[3/2] w-full overflow-hidden rounded-[20px]">
+            <Image
+              src="/images/close-up-boy-playing-kids-park.jpg"
+              alt="close-up-boy-playing-kids-park"
+              fill
+              priority
+              quality={60}
+              sizes="calc(100vw - 40px)"
+              className="object-cover"
+            />
+          </div>
           <div className="mt-6 flex justify-center">
             <Link
               href="/contact"
