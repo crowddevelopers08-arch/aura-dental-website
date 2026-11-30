@@ -45,10 +45,7 @@ export default function WhyAuraDental() {
   return (
     <section className="bg-white px-5 py-[30px] md:py-[50px]">
       <div className="mx-auto max-w-[1240px]">
-        <SectionLabel
-          icon="/images/aura-dental-happy-teeth.svg"
-          label="Why Aura Dental"
-        />
+        <SectionLabel icon="/images/aura-dental-happy-teeth.svg" label="Why Aura Dental" />
 
         <h2 className="mt-4 text-center text-[32px] font-bold leading-[1.3] text-black">
           Experience the Aura of Care
@@ -69,9 +66,7 @@ export default function WhyAuraDental() {
                   {b.title}
                 </h4>
               </div>
-              <p className="mt-3 text-[18px] leading-[1.4] text-[#444]">
-                {b.description}
-              </p>
+              <p className="mt-3 text-[18px] leading-[1.4] text-[#444]">{b.description}</p>
             </div>
           ))}
 
@@ -81,12 +76,11 @@ export default function WhyAuraDental() {
           <div className="order-first md:order-none md:col-start-2 md:row-start-1 md:row-span-2 md:self-center">
             <div className="relative mx-auto aspect-[4/5] w-full max-w-[380px] overflow-hidden rounded-2xl md:max-w-none">
               <Image
-                src="/images/doctor-treatment.webp"
+                src="/images/DSC08450.jpg"
                 alt="Dr. Siva Nagini treating a patient at Aura Dental"
                 fill
-                loading="lazy"
                 quality={60}
-                sizes="(min-width: 1280px) 371px, (min-width: 768px) calc((100vw - 168px) / 3), (min-width: 420px) 380px, calc(100vw - 40px)"
+                sizes="(min-width: 768px) 33vw, min(380px, calc(100vw - 40px))"
                 className="object-cover"
               />
             </div>

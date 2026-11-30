@@ -13,15 +13,15 @@ const GA_MEASUREMENT_ID = "G-5F0RY0172V";
  */
 const openSans = Open_Sans({
   subsets: ["latin"],
+  weight: ["400", "700"],
   display: "swap",
-  preload: true,
   variable: "--font-open-sans",
 });
 
 const ebGaramond = EB_Garamond({
   subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
   display: "swap",
-  preload: true,
   variable: "--font-eb-garamond",
 });
 
