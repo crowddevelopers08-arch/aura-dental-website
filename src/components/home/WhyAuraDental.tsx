@@ -79,7 +79,7 @@ export default function WhyAuraDental() {
                 src="/images/DSC08450.jpg"
                 alt="Dr. Siva Nagini treating a patient at Aura Dental"
                 fill
-                sizes="(min-width: 768px) 33vw, 380px"
+                sizes="(min-width: 768px) 33vw, min(380px, calc(100vw - 40px))"
                 className="object-cover"
               />
             </div>

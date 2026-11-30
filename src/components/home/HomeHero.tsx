@@ -117,6 +117,7 @@ export default function HomeHero() {
             width={1200}
             height={800}
             priority
+            sizes="calc(100vw - 40px)"
             className="h-auto w-full rounded-[20px] object-cover"
           />
           <div className="mt-6 flex justify-center">

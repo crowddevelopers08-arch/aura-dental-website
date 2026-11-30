@@ -20,7 +20,7 @@ export default function PatientStoryCard({ story }: { story: PatientStory }) {
           src={flipped ? story.after : story.before}
           alt={`${story.title} — ${flipped ? "after" : "before"} treatment`}
           fill
-          sizes="(max-width: 768px) 90vw, 400px"
+          sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 1024px) 45vw, 380px"
           className="object-cover transition-opacity duration-300"
         />
         <button
