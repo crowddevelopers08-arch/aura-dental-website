@@ -49,10 +49,15 @@
 
 /* Anyone who asked for less motion gets a static, hand-scrollable track. */
 @media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
   .animate-marquee,
   .animate-offer-pulse {
     animation: none;
   }
+
   .marquee-viewport {
     overflow-x: auto;
   }
