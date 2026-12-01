@@ -78,7 +78,7 @@ export default function LocationPageTemplate({ location }: { location: LocationP
       {/* Treatments */}
       <AboutTreatments compactMobileTop />
 
-      {/* Doctor */}
+      {/*Doctor */}
       <section className="bg-white px-5 py-[30px] md:py-[50px]">
         <div className="mx-auto grid max-w-[1240px] grid-cols-1 items-center gap-6 md:grid-cols-[0.47fr_1fr] md:gap-10">
           <div className="hidden md:order-1 md:block md:self-center">
