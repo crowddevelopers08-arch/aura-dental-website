@@ -7,6 +7,8 @@ type Props = {
   ctaHref?: string;
   /** The listing pages (/blogs, /newsletter) run their title flush left. */
   align?: "center" | "left";
+  /** Tightens the transition to the following section on large screens only. */
+  compactDesktopBottom?: boolean;
   children?: React.ReactNode;
 };
 
@@ -17,6 +19,7 @@ export default function PageHero({
   ctaLabel,
   ctaHref,
   align = "center",
+  compactDesktopBottom = false,
   children,
 }: Props) {
   // Less bottom padding than top: the gradient already fades to white, so a
@@ -25,7 +28,9 @@ export default function PageHero({
   return (
     <section
       className={`bg-gradient-to-b from-[#ddd5ca] to-white px-5 ${
-        left ? "pt-6 pb-0 md:pt-[50px]" : "pt-6 pb-5 md:pt-[60px] md:pb-10"
+        left
+          ? "pt-6 pb-0 md:pt-[50px]"
+          : `pt-6 pb-5 md:pt-[60px] md:pb-10${compactDesktopBottom ? " lg:pb-5" : ""}`
       }`}
     >
       <div className={`mx-auto max-w-[1240px] ${left ? "text-left" : "text-center"}`}>

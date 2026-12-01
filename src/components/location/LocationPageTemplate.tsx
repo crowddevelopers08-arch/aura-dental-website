@@ -18,10 +18,11 @@ export default function LocationPageTemplate({ location }: { location: LocationP
         intro={location.heroIntro}
         ctaLabel="Book Your Free Consultation"
         ctaHref="/contact"
+        compactDesktopBottom
       />
 
       {/* About this clinic */}
-      <section className="bg-white px-5 py-[30px] md:py-[50px]">
+      <section className="bg-white px-5 py-[30px] md:py-[50px] lg:pt-6">
         <div className="mx-auto grid max-w-[1240px] grid-cols-1 items-center gap-6 md:grid-cols-2 md:gap-10">
           <div>
             <SectionLabel
