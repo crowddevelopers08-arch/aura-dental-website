@@ -9,6 +9,8 @@ type Props = {
   align?: "center" | "left";
   /** Tightens the transition to the following section on large screens only. */
   compactDesktopBottom?: boolean;
+  /** Reduces top padding on large screens so the hero fits in the viewport. */
+  compactDesktopTop?: boolean;
   children?: React.ReactNode;
 };
 
@@ -20,6 +22,7 @@ export default function PageHero({
   ctaHref,
   align = "center",
   compactDesktopBottom = false,
+  compactDesktopTop = false,
   children,
 }: Props) {
   // Less bottom padding than top: the gradient already fades to white, so a
@@ -30,7 +33,7 @@ export default function PageHero({
       className={`bg-gradient-to-b from-[#ddd5ca] to-white px-5 ${
         left
           ? "pt-6 pb-0 md:pt-[50px]"
-          : `pt-6 pb-5 md:pt-[60px] md:pb-10${compactDesktopBottom ? " lg:pb-5" : ""}`
+          : `pt-6 pb-5 md:pt-[60px] md:pb-10${compactDesktopBottom ? " lg:pb-5" : ""}${compactDesktopTop ? " lg:pt-6" : ""}`
       }`}
     >
       <div className={`mx-auto max-w-[1240px] ${left ? "text-left" : "text-center"}`}>

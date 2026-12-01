@@ -16,10 +16,13 @@ export default function LocationPageTemplate({ location }: { location: LocationP
       <PageHero
         title={location.heroHeading}
         intro={location.heroIntro}
-        ctaLabel="Book Your Free Consultation"
-        ctaHref="/contact"
         compactDesktopBottom
-      />
+        compactDesktopTop
+      >
+        <div className="mt-5 md:mt-8 lg:hidden">
+          <Button href="/contact">Book Your Free Consultation</Button>
+        </div>
+      </PageHero>
 
       {/* About this clinic */}
       <section className="bg-white px-5 py-[30px] md:py-[50px] lg:pt-6">
@@ -92,7 +95,7 @@ export default function LocationPageTemplate({ location }: { location: LocationP
             />
           </div>
           <div className="order-1 md:order-2">
-            <h2 className="mt-4 text-center text-[32px] font-bold leading-[1.3] text-black md:text-left">
+            <h2 className="text-center text-[32px] font-bold leading-[1.3] text-black md:text-left">
               Dr. Siva Nagini Yalavarthi
             </h2>
             <p className="mt-1 text-center text-[20px] font-semibold text-[#d3b871] md:text-left">

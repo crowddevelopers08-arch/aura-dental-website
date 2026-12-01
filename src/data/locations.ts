@@ -48,7 +48,7 @@ export const LOCATION_PAGES: Record<string, LocationPage> = {
     address: "Swathi Plaza, Viswaswara Nagar Colony, Madinaguda, Hyderabad - 49, TS, India",
     phone: "+91 7842871414",
     tel: "tel:+917842871414",
-    mapUrl: "https://maps.app.goo.gl/JhzsPSCMk49nHjkH6",
+    mapUrl: "https://www.google.com/maps/dir/?api=1&destination=17.4952326,78.3462548",
     mapEmbed:
       "https://www.google.com/maps/embed?pb=!1m26!1m12!1m3!1d7968088.36467161!2d73.6580061671987!3d12.800039673350343!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m11!3e6!4m3!3m2!1d8.276009799999999!2d77.3059878!4m5!1s0x3bcb9352f4ae8f9b%3A0x15930433d75c3912!2sAura%20Dental%20%7C%20Dr.%20Siva%20Nagini%20%7C%20Madeenaguda%2C%203rd%20floor%2C%20Swathi%20Plaza%2C%20Plot%20No.%201%20%26%2025%2C%20Viswaswara%20Nagar%20Colony%20Madeenaguda%20Village%2C%20Serilingampalle%20(M)%2C%20Hyderabad%2C%20Telangana%20500049!3m2!1d17.495232599999998!2d78.3462548!5e0!3m2!1sen!2sin!4v1796115637744!5m2!1sen!2sin",
     landmarks: [
@@ -122,7 +122,7 @@ export const LOCATION_PAGES: Record<string, LocationPage> = {
       "473/c, 474 C, 2nd floor, C block, Aura Dental Clinic, Kondapur, Raghavendra Colony, Hyderabad - 84, TS, India",
     phone: "+91 9963262774",
     tel: "tel:+919963262774",
-    mapUrl: "https://maps.app.goo.gl/9MmEEkXKP2ob5zcq8",
+    mapUrl: "https://www.google.com/maps/dir/?api=1&destination=17.4696775,78.3589752",
     mapEmbed:
       "https://www.google.com/maps/embed?pb=!1m26!1m12!1m3!1d7968290.7668809565!2d73.65800462929997!3d12.793632129651785!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m11!3e6!4m3!3m2!1d8.276009799999999!2d77.3059878!4m5!1s0x3bcb937487b4ef2b%3A0x22d949331597ced8!2sAura%20Dental%20Clinic%20%7C%20Dr.%20Siva%20Nagini%2C%20Service%20Center%2C%20Aura%20Dental%20Clinic%20-%20Dr%20Siva%20Nagini%20473%2Fc%202nd%20floor%2C%20C%20block%2C%20474%20C%2C%20opp.%20Gem%20motors%2C%20Raghavendra%20Colony%2C%20kondapur%2C%20Hyderabad%2C%20Telangana%20500084!3m2!1d17.4696775!2d78.3589752!5e0!3m2!1sen!2sin!4v1796115705897!5m2!1sen!2sin",
     landmarks: [

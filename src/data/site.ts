@@ -13,7 +13,7 @@ export const LOCATIONS = [
     address: "Swathi Plaza, Viswaswara Nagar Colony, Madinaguda, Hyderabad - 49, TS, India",
     phone: "+91 7842871414",
     tel: "tel:+917842871414",
-    map: "https://maps.app.goo.gl/JhzsPSCMk49nHjkH6",
+    map: "https://www.google.com/maps/dir/?api=1&destination=17.4952326,78.3462548",
   },
   {
     name: "Kondapur",
@@ -21,7 +21,7 @@ export const LOCATIONS = [
       "473/c, 474 C, 2nd floor, C block, Aura Dental Clinic, Kondapur, Raghavendra Colony, Hyderabad - 84, TS, India",
     phone: "+91 9963262774",
     tel: "tel:+919963262774",
-    map: "https://maps.app.goo.gl/9MmEEkXKP2ob5zcq8",
+    map: "https://www.google.com/maps/dir/?api=1&destination=17.4696775,78.3589752",
   },
 ];
 
