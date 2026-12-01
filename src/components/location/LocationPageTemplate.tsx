@@ -6,7 +6,7 @@ import CommitmentBand from "@/components/sections/CommitmentBand";
 import ServiceFaq from "@/components/services/ServiceFaq";
 import SectionLabel from "@/components/ui/SectionLabel";
 import Button from "@/components/ui/Button";
-import { OPENING_HOURS, SITE } from "@/data/site";
+import { OPENING_HOURS, SITE, SOCIAL_LINKS } from "@/data/site";
 import { TEAM_PHOTOS } from "@/data/galleryPhotos";
 import type { LocationPage } from "@/data/locations";
 
@@ -270,6 +270,90 @@ export default function LocationPageTemplate({ location }: { location: LocationP
       <ServiceFaq items={location.faqs} />
 
       <CommitmentBand />
+
+      {/* Structured Data — Dentist + MedicalClinic */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": ["Dentist", "MedicalClinic"],
+            "@id": `https://www.auradental.ai/${location.slug}#clinic`,
+            name: `Aura Dental – ${location.name}`,
+            url: `https://www.auradental.ai/${location.slug}`,
+            telephone: location.phone,
+            email: SITE.email,
+            image: "https://www.auradental.ai/images/clinic-reception-1.jpg",
+            address: {
+              "@type": "PostalAddress",
+              streetAddress: location.address.replace(/, Hyderabad.*/, ""),
+              addressLocality: "Hyderabad",
+              addressRegion: "Telangana",
+              postalCode: location.postalCode,
+              addressCountry: "IN",
+            },
+            geo: {
+              "@type": "GeoCoordinates",
+              latitude: location.geo.lat,
+              longitude: location.geo.lng,
+            },
+            openingHoursSpecification: [
+              {
+                "@type": "OpeningHoursSpecification",
+                dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+                opens: "09:00",
+                closes: "21:00",
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                dayOfWeek: "Sunday",
+                opens: "10:00",
+                closes: "17:00",
+              },
+            ],
+            sameAs: SOCIAL_LINKS.map((s) => s.href),
+            medicalSpecialty: "Dentistry",
+          }).replace(/</g, "\\u003c"),
+        }}
+      />
+
+      {/* Structured Data — Physician */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Physician",
+            "@id": `https://www.auradental.ai/${location.slug}#doctor`,
+            name: "Dr. Siva Nagini Yalavarthi",
+            jobTitle: "Implantologist & Prosthodontist",
+            medicalSpecialty: ["Prosthodontics", "Dental Implantology"],
+            image: "https://www.auradental.ai/images/specialist-dental-clinic-near-madeenaguda-updated.png",
+            worksAt: {
+              "@id": `https://www.auradental.ai/${location.slug}#clinic`,
+            },
+          }).replace(/</g, "\\u003c"),
+        }}
+      />
+
+      {/* Structured Data — FAQPage */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: location.faqs.map((faq) => ({
+              "@type": "Question",
+              name: faq.question,
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: faq.answer,
+              },
+            })),
+          }).replace(/</g, "\\u003c"),
+        }}
+      />
     </>
   );
 }
