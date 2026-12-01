@@ -68,6 +68,8 @@ export const NAV_LINKS = [
 export const QUICK_LINKS = [
   { label: "Home", href: "/" },
   { label: "About Us", href: "/about-us" },
+  { label: "Madinaguda Clinic", href: "/dental-clinic-madinaguda" },
+  { label: "Kondapur Clinic", href: "/dental-clinic-kondapur" },
   { label: "Contact Us", href: "/contact" },
   { label: "NewsLetter", href: "/newsletter" },
   { label: "Blogs", href: "/blogs" },

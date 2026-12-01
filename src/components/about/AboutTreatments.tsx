@@ -57,11 +57,13 @@ function Arrow({ dir }: { dir: "prev" | "next" }) {
   );
 }
 
-export default function AboutTreatments() {
+export default function AboutTreatments({ compactMobileTop = false }: { compactMobileTop?: boolean }) {
   const { trackRef, index, count, goTo, next, prev, holdProps } = useCarousel();
 
   return (
-    <section className="bg-white px-5 py-[30px] md:py-[50px]">
+    <section
+      className={`bg-white px-5 pb-[30px] ${compactMobileTop ? "pt-0" : "pt-[30px]"} md:py-[50px]`}
+    >
       <div className="mx-auto max-w-[1240px]" {...holdProps}>
         {/* Stacked and centred on phones, heading-left/arrows-right from md */}
         <div className="flex flex-col items-center gap-4 md:flex-row md:justify-between">
